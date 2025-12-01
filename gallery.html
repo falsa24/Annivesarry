@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | For My Baby ❤️</title>
+    <link rel="stylesheet" href="surprise.css">
+    
+    <style>
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+            padding: 10px;
+        }
+
+        .photo-card {
+            background: #ffe6f3;
+            border-radius: 15px;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(255, 100, 150, 0.25);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 14px rgba(255, 77, 166, 0.35);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .caption {
+            margin-top: 8px;
+            color: #ff3e8d;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>For My Baby ❤️</h1>
+        <p>A special place just for you</p>
+    </div>
+
+    <div class="navbar">
+        <a href="surprise.html">Home</a>
+        <a href="music.html">Music 🎵</a>
+        <a class="active" href="gallery.html">Gallery 🖼</a>
+        <a href="notes.html">Notes 📝</a>
+    </div>
+
+    <div class="content">
+        <h2>Our Beautiful Moments 📸</h2>
+        <p>Memories that always make me smile ❤️</p>
+
+        <div class="gallery-container">
+
+            <div class="photo-card">
+                <img src="fotbar.jpeg" alt="">
+                <div class="caption">first time fotbar 💕</div>
+            </div>
+
+            <div class="photo-card">
+                <img src="hujan.jpeg" alt="">
+                <div class="caption">kehujanan >< </div>
+            </div>
+
+            <div class="photo-card">
+                <img src="berdua.jpeg" alt="">
+                <div class="caption">My favorite photo ❤️</div>
+            </div>
+
+            <div class="photo-card">
+                <img src="Lunch-Date.jpeg" alt="">
+                <div class="caption">Gacoan Date Date😋🍜</div>
+            </div>
+
+            <div class="photo-card">
+                <img src="senyum.jpeg" alt="">
+                <div class="caption">Our favorite moment 💗</div>
+            </div>
+
+            <div class="photo-card">
+                <img src="favorite-day.jpeg" alt="">
+                <div class="caption">Our happy day</div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

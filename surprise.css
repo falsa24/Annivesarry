@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #ffe3f1 url('https://i.ibb.co/0V1yQjg/hearts.png');
+    background-size: contain;
+    background-repeat: repeat;
+}
+
+.header {
+    text-align: center;
+    padding: 30px 0;
+    background: linear-gradient(#ff6bb2, #ff3e92);
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background: #ff8ec7;
+    padding: 12px 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: all 0.25s ease-in-out;
+    position: relative;
+}
+
+/* Hover efek */
+.navbar a:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0px 4px 12px rgba(255, 64, 129, 0.4);
+}
+
+/* Garis bawah glowing saat hover */
+.navbar a:hover::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -4px;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 3px;
+    background: #ffffff;
+    box-shadow: 0 0 8px #fff;
+    border-radius: 10px;
+}
+
+/* Halaman aktif */
+.navbar a.active {
+    background: #ff4da6;
+    box-shadow: 0px 4px 12px rgba(255, 64, 129, 0.5);
+    transform: scale(1.08);
+}
+
+/* Garis bawah glowing untuk active */
+.navbar a.active::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -4px;
+    transform: translateX(-50%);
+    width: 70%;
+    height: 3px;
+    background: #fff;
+    box-shadow: 0 0 10px #fff;
+    border-radius: 10px;
+}
+
+.content {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.content h2 {
+    font-size: 28px;
+    color: #d3316d;
+}
+
+button {
+    margin-top: 20px;
+    background: #ff6bb2;
+    padding: 12px 25px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.25s ease-in-out;
+    box-shadow: 0px 4px 12px rgba(255, 105, 180, 0.3);
+}
+
+button:hover {
+    background: #e64394;
+    transform: scale(1.07);
+    box-shadow: 0px 8px 20px rgba(255, 64, 129, 0.45);
+}
+
+#reply {
+    margin-top: 15px;
+    font-size: 20px;
+    color: #c32266;
+    font-weight: 600;
+}
+
+textarea {
+    width: 70%;
+    height: 150px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #ff80bf;
+    font-size: 16px;
+    outline: none;
+}

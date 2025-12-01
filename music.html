@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music | For My Baby ❤️</title>
+    <link rel="stylesheet" href="surprise.css">
+    
+
+    <style>
+        .music-list {
+            max-width: 500px;
+            margin: auto;
+            margin-top: 20px;
+        }
+
+        .music-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #ffe6f2;
+            padding: 12px 15px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            border: 1px solid #ffb6d9;
+        }
+
+        .music-item span {
+            font-size: 18px;
+            color: #ff4da6;
+            font-weight: bold;
+        }
+
+        .playBtn {
+            padding: 8px 15px;
+            background: #ff4da6;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .playBtn:hover {
+            background: #ff1f8a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>For My Baby ❤️</h1>
+        <p>A special place just for you</p>
+    </div>
+
+    <div class="navbar">
+        <a href="surprise.html">Home</a>
+        <a class="active" href="music.html">Music 🎵</a>
+        <a href="gallery.html">Gallery 🖼</a>
+        <a href="notes.html">Notes 📝</a>
+    </div>
+
+    <div class="content">
+        <h2>Your Music 🎶</h2>
+        <p>Lagu yang mengingatkanku sama kamu ❤️</p>
+
+        <!-- LIST MUSIK -->
+        <div class="music-list">
+
+            <div class="music-item">
+                <span>Pretty - JVKE</span>
+                <button class="playBtn" onclick="playMusic('jvke-pretty.mp3')">Play</button>
+            </div>
+
+            <div class="music-item">
+                <span>10.000 Hours - Justin Bieber</span>
+                <button class="playBtn" onclick="playMusic('10000hours-justin Bieber.mp3')">Play</button>
+            </div>
+
+            <div class="music-item">
+                <span>Blue - Yung Kai</span>
+                <button class="playBtn" onclick="playMusic('Blue.mp3')">Play</button>
+            </div>
+
+        </div>
+
+        <!-- AUDIO PLAYER -->
+        <audio id="player" autoplay loop></audio>
+
+    </div>
+
+    <script>
+        const audio = document.getElementById("player");
+
+        function playMusic(src) {
+            audio.src = src;
+            audio.muted = false;
+            audio.play();
+        }
+
+        // Autounmute delay
+        window.onload = () => {
+            setTimeout(() => {
+                audio.muted = false;
+            }, 800);
+        };
+    </script>
+
+</body>
+</html>
